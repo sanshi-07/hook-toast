@@ -1,0 +1,40 @@
+{
+  "name": "hook-toast",
+  "version": "0.1.0",
+  "description": "Clickable desktop notification card for coding agent hooks (Claude Code, Codex, or any command)",
+  "license": "MIT",
+  "bin": {
+    "hook-toast": "bin/hook-toast.js"
+  },
+  "files": [
+    "bin/",
+    "windows/",
+    "macos/",
+    "examples/",
+    "docs/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "os": [
+    "win32",
+    "darwin"
+  ],
+  "keywords": [
+    "claude-code",
+    "codex",
+    "hooks",
+    "notification",
+    "desktop-notification",
+    "toast",
+    "wpf",
+    "macos",
+    "appkit"
+  ],
+  "scripts": {
+    "test": "node --test tests/cli.test.js tests/macos-hook.test.js"
+  }
+}

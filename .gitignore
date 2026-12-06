@@ -1,0 +1,10 @@
+# runtime logs (may contain window titles / project names)
+*.log
+
+# macOS renderer build cache
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini

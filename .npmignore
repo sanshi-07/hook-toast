@@ -1,0 +1,6 @@
+*.log
+.cache/
+tests/
+.github/
+.gitignore
+.gitattributes
