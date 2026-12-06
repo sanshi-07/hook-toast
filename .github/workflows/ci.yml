@@ -44,4 +44,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Compile macOS renderer
-        run: swiftc -O -framework Cocoa -o /tmp/notify-mac macos/notify-mac.swift
+        run: swiftc -O -parse-as-library -framework Cocoa -o /tmp/notify-mac macos/notify-mac.swift

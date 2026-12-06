@@ -140,7 +140,8 @@ function ensureBinary() {
     }
     const swiftc = fs.existsSync('/usr/bin/swiftc') ? '/usr/bin/swiftc' : 'swiftc';
     const tmp = BIN + '.tmp';
-    const result = spawnSync(swiftc, ['-O', '-framework', 'Cocoa', '-o', tmp, SRC],
+    const result = spawnSync(swiftc,
+      ['-O', '-parse-as-library', '-framework', 'Cocoa', '-o', tmp, SRC],
       { encoding: 'utf8', timeout: 60000 });
     if (result.error || result.status !== 0) {
       try {

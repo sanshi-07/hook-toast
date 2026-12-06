@@ -23,7 +23,7 @@ struct Options {
 
 func parseOptions() -> Options {
     var opt = Options()
-    var args = Array(CommandLine.arguments.dropFirst())
+    let args = Array(CommandLine.arguments.dropFirst())
     var i = 0
     while i + 1 < args.count {
         let key = args[i]
